@@ -162,6 +162,10 @@ main h1 {
     padding: 10px 0;
 }
 
+.dark-mode .skills-scroll {
+    background-color: white;
+}
+
 .skill-item,
 .grade-item {
     flex-shrink: 0;
@@ -197,7 +201,7 @@ main h1 {
     max-width: 250px;
     white-space: normal;
     word-wrap: break-word;
-    display: none;
+    /* display: none; */
     z-index: 1000;
     box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
 }
