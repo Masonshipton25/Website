@@ -8,5 +8,3 @@ This is the personal website of me, Mason Shipton. The website includes sections
 - **Research**: My Laboratory research work and Publications.
 - **Resume/CV**: My Resume.
 - **Contact**: My Contact Information and Social Media.
-
-I hope to soon add educational material for the courses I offer support for as a peer educator at Ontario Tech University.
