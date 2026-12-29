@@ -1,3 +1,5 @@
+import { assetPath } from "../utils/assetPath.js";
+
 function AboutPage() {
     return (
         <section className="content">
@@ -8,7 +10,7 @@ function AboutPage() {
             <div className="text-and-image">
                 <p id="p-dark-mode-change">My passion for programming began in high school, inspired by my Papa, who programmed in his free time and applied those skills in his career as a high school teacher in English, French, and Math. Back in the 1990s, he created a website for students to view notes, submit work, and ask questions—long before such tools became commonplace. He introduced me to Scratch and later Python, sparking my interest in Computer Science.</p>
                 <figure>
-                    <img src="images/about/john_douglas_shipton.jpg" alt="My Papa, John Douglas, Shipton, 1949-2024" className="generic-image"/>
+                    <img src={assetPath("images/about/john_douglas_shipton.jpg")} alt="My Papa, John Douglas, Shipton, 1949-2024" className="generic-image"/>
                     <figcaption id="p-dark-mode-change">My Papa, John Douglas, Shipton, 1949-2024</figcaption>
                 </figure>
             </div>
@@ -16,7 +18,7 @@ function AboutPage() {
             <div className="text-and-image">
                 <p id="p-dark-mode-change">At the end of my first year of university, I became a research team lead for Lee Language Lab (L³), a language technology research laboratory focusing on language diversity and multilinguality. The laboratory is a collaboration between Ontario Tech University and the University of Toronto, and is under Prof. Annie En-Shiun Lee. This lab combines linguistics and technology, aligning with my bilingual background in English and French and my interest in how history and geography shape languages.</p>
                 <figure>
-                    <img src="images/about/al_bbq.jpg" alt="Lee Language Lab (L³) at an AI Research Summer BBQ & Networking Event" className="generic-image"/>
+                    <img src={assetPath("images/about/al_bbq.jpg")} alt="Lee Language Lab (L³) at an AI Research Summer BBQ & Networking Event" className="generic-image"/>
                     <figcaption id="p-dark-mode-change">Lee Language Lab (L³) at an AI Research Summer BBQ & Networking Event</figcaption>
                 </figure>
             </div>
@@ -24,7 +26,7 @@ function AboutPage() {
             <div className="text-and-image">
                 <p id="p-dark-mode-change">At L³, I led the development of URIEL+, a Python-based database of linguistic features for over 8,000 languages. This database significantly improved natural language processing (NLP) task performance by up to 50%, and our work was recognized with a paper accepted at COLING 2025. In addition, I played a key role in co-developing the NLP curriculum and assignments at Ontario Tech, earning the Audience Award at the Association for Computational Linguistics (ACL) conference.</p>
                 <figure>
-                    <img src="images/about/audience_award.jpg" alt="Audience Award at the Association for Computational Linguistics (ACL) conference" className="generic-image"/>
+                    <img src={assetPath("images/about/audience_award.jpg")} alt="Audience Award at the Association for Computational Linguistics (ACL) conference" className="generic-image"/>
                     <figcaption id="p-dark-mode-change">Audience Award at the Association for Computational Linguistics (ACL) conference</figcaption>
                 </figure>
             </div>
@@ -50,7 +52,7 @@ function AboutPage() {
                     </li>
                 </ul>
                 <figure>
-                    <img src="images/about/university.jpg" alt="Ontario Tech University" className="generic-image"/>
+                    <img src={assetPath("images/about/university.jpg")} alt="Ontario Tech University" className="generic-image"/>
                     <figcaption id="p-dark-mode-change">Ontario Tech University</figcaption>
                 </figure>
             </div>  
@@ -75,7 +77,7 @@ function AboutPage() {
                     </li>
                 </ul>
                 <figure>
-                    <img src="images/about/professors.jpg" alt="My Professors and I" className="generic-image"/>
+                    <img src={assetPath("images/about/professors.jpg")} alt="My Professors and I" className="generic-image"/>
                     <figcaption id="p-dark-mode-change">My Professors and I</figcaption>
                 </figure>
             </div>
@@ -87,7 +89,7 @@ function AboutPage() {
             <div className="text-and-image">
                 <p id="p-dark-mode-change">Outside of academics and research work, I am interested in current events, history, geography, reading, swimming, skiing, and spending time in nature through hiking. My fascination with languages, fueled by my bilingual background in English and French, deepens my appreciation for how cultures and communication evolve. Looking ahead, I am actively seeking a co-op role where I can apply my expertise, continue to grow, and contribute to a company's success.</p>
                 <figure>
-                    <img src="images/about/ripley.jpg" alt="Me at Ripley's Aquarium, Toronto" className="generic-image"/>
+                    <img src={assetPath("images/about/ripley.jpg")} alt="Me at Ripley's Aquarium, Toronto" className="generic-image"/>
                     <figcaption id="p-dark-mode-change">Me at Ripley’s Aquarium, Toronto</figcaption>
                 </figure>
             </div>

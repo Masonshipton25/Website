@@ -3,7 +3,7 @@ body {
     font-family: 'Montserrat', sans-serif;
     margin: 0;
     padding: 0;
-    background-image: url('images/background.jpg');
+    background-image: url('/images/background.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -14,7 +14,7 @@ body {
 
 /* Dark Mode Styling */
 .dark-mode {
-    background-image: url('images/dark-mode.jpg');
+    background-image: url('/images/dark-mode.jpg');
     background-color: #121212;
     color: white;
 }
