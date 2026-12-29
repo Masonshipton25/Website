@@ -1,6 +1,11 @@
+import { useEffect } from "react";
 import { assetPath } from "../utils/assetPath.js";
 
 function AboutPage() {
+    useEffect(() => {
+        document.title = "Mason Shipton - About Me";
+    }, []);
+
     return (
         <section className="content">
             <div className="text-and-image">
