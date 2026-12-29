@@ -7,7 +7,7 @@ function Header() {
         <header>
             <h1 id="h1-dark-mode-change">Mason Shipton</h1>
             <p>
-                {text}
+                {text || "\u00A0"}
             </p>
         </header>
     );
