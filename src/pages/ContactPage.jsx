@@ -1,6 +1,11 @@
+import { useEffect } from "react";
 import { assetPath } from "../utils/assetPath.js";
 
 function ContactPage() {
+    useEffect(() => {
+        document.title = "Mason Shipton - Contact";
+    }, []);
+
     return (
         <section className="content">
             <div className="text-and-image">
