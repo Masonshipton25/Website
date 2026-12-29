@@ -26,8 +26,10 @@ function ResearchPage() {
             </div>
 
             <figure>
-                <iframe width="420" height="315"
+                <iframe
                     src="https://www.youtube.com/embed/teqLE4P0AiI">
+                    title="URIEL+ presentation at COLING 2025"
+                    allowFullScreen
                 </iframe>
                 <figcaption id="p-dark-mode-change">Video of the URIEL+ conference presentation at COLING 2025 by Aditya Khan.</figcaption>
             </figure>
@@ -80,8 +82,10 @@ function ResearchPage() {
             </div>
 
             <figure>
-                <iframe width="420" height="315"
+                <iframe
                     src="https://www.youtube.com/embed/ZCM5J7Ehw40">
+                    title="CSCI 4055U presentation at ACL 2024"
+                    allowFullScreen  
                 </iframe>
                 <figcaption id="p-dark-mode-change">Video of the CSCI 4055U conference presentation at ACL 2024 by Mekael Wasti, Kosei Uemura, and I.</figcaption>
             </figure>

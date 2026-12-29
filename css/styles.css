@@ -354,6 +354,32 @@ a {
     border-radius: var(--radius-md);
 }
 
+/* ---------- Videos ---------- */
+iframe[src*="youtube"] {
+    display: block;
+    width: 100%;
+    max-width: 45rem;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    border: 0;
+}
+
+figure {
+    margin: 1em 0;
+}
+
+/* ---------- Resume ---------- */
+object[type="application/pdf"] {
+    display: none;
+    width: 100%;
+    max-width: 50rem;
+    height: auto;
+    aspect-ratio: 8.5 / 11;
+    margin: 0 auto;
+    border: 0;
+}
+
 @media (min-width: 30em) {
     :root {
         --image-width: 21.875rem;
@@ -473,5 +499,13 @@ a {
     ul,
     ol {
         padding-left: var(--space-sm);
+    }
+
+    figure {
+        margin: 1em 2.5rem;
+    }
+
+    object[type="application/pdf"] {
+        display: block;
     }
 }
