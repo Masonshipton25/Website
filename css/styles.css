@@ -130,11 +130,12 @@ nav ul li {
 }
 
 nav ul li a {
+    display: inline-block;
     color: var(--color-accent);
     font-weight: bold;
     text-decoration: none;
     font-size: var(--fs-base);
-    padding: 0.125rem 0.3125rem;
+    padding: 0.5rem 0.3125rem;
 }
 
 nav ul li a:hover {
@@ -334,12 +335,12 @@ ol {
 
 ul,
 ol {
-    padding-left: 1.5625rem;
+    padding-left: 1.25rem;
 }
 
 ul ul {
     list-style: circle;
-    margin: var(--space-2xs) 0 var(--space-2xs) var(--space-md);
+    margin: var(--space-2xs) 0;
 }
 
 /* ---------- Links and Logos ---------- */
@@ -507,6 +508,10 @@ object[type="application/pdf"] {
     ul,
     ol {
         padding-left: var(--space-sm);
+    }
+
+    ul ul {
+        margin-left: var(--space-md);
     }
 
     figure {
