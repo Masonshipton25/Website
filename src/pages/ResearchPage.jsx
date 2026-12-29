@@ -13,7 +13,7 @@ function ResearchPage() {
             </div>
 
             <div className="text-and-image">
-                <p id="p-dark-mode-change">Since April 2024, I have been working at Lee Language Lab (L³), a research lab at Ontario Tech University and the University of Toronto, led by Dr. Annie En-Shiun Lee. The lab focuses on language diversity and multilingualism in language technology, aiming to make the technology more inclusive and accessible. Notable publications from the lab include <a href="https://arxiv.org/abs/2406.09334" target="_blank" rel="noopener">ProxyLM</a>, a framework for predicting the performance of models such as M2M100 and NLLB in multilingual settings; <a href="https://aclanthology.org/2024.findings-emnlp.793/" target="_blank" rel="noopener">AfriInstruct</a>, which explores instruction-tuning for multiple African languages across various tasks; and <a href="https://arxiv.org/abs/2409.18472" target="_blank" rel="noopener">URIEL+</a>, a knowledge base of language features for natural language processing tasks and linguistics, which I led the development of. Learn more about Lee Language Lab <a href="https://www.cs.toronto.edu/~ealee/public/" target="_blank" rel="noopener">here</a>.</p>
+                <p id="p-dark-mode-change">Since April 2024, I have been working at Lee Language Lab (L³), a research lab at Ontario Tech University and the University of Toronto, led by Dr. Annie En-Shiun Lee. The lab focuses on language diversity and multilingualism in language technology, aiming to make the technology more inclusive and accessible. Notable publications from the lab include <a href="https://arxiv.org/abs/2406.09334" target="_blank" rel="noopener">ProxyLM</a>, a framework for predicting the performance of models such as M2M100 and NLLB in multilingual settings; <a href="https://aclanthology.org/2024.findings-emnlp.793/" target="_blank" rel="noopener">AfriInstruct</a>, which explores instruction-tuning for multiple African languages across various tasks; and <a href="https://arxiv.org/abs/2409.18472" target="_blank" rel="noopener">URIEL+</a>, a knowledge base of language features for natural language processing tasks and linguistics, which I led the development of. Learn more about Lee Language Lab: <a href="https://www.cs.toronto.edu/~ealee/public/" target="_blank" rel="noopener">Lee Language Lab website</a>.</p>
                 
                 <figure>
                     <img src={assetPath("images/research/leelab.jpg")} alt="Lee Language Lab (L³) Logo" className="generic-image"/>
@@ -27,10 +27,10 @@ function ResearchPage() {
 
             <figure>
                 <iframe
-                    src="https://www.youtube.com/embed/teqLE4P0AiI">
+                    src="https://www.youtube.com/embed/teqLE4P0AiI"
                     title="URIEL+ presentation at COLING 2025"
                     allowFullScreen
-                </iframe>
+                ></iframe>
                 <figcaption id="p-dark-mode-change">Video of the URIEL+ conference presentation at COLING 2025 by Aditya Khan.</figcaption>
             </figure>
 
@@ -83,10 +83,10 @@ function ResearchPage() {
 
             <figure>
                 <iframe
-                    src="https://www.youtube.com/embed/ZCM5J7Ehw40">
+                    src="https://www.youtube.com/embed/ZCM5J7Ehw40"
                     title="CSCI 4055U presentation at ACL 2024"
                     allowFullScreen  
-                </iframe>
+                ></iframe>
                 <figcaption id="p-dark-mode-change">Video of the CSCI 4055U conference presentation at ACL 2024 by Mekael Wasti, Kosei Uemura, and I.</figcaption>
             </figure>
 
