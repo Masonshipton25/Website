@@ -21,11 +21,11 @@
     --fs-sm: 0.9375rem;
     --fs-base: 1rem;
     --fs-md: 1.125rem;
-    --fs-lg: 1.2rem;
+    --fs-lg: 1.0625rem;
     --fs-xl: 1.25rem;
-    --fs-xxl: 1.3rem;
-    --fs-header: clamp(2rem, 1rem + 4vw, 4rem);
-    --fs-title: clamp(2rem, 1.25rem + 3.5vw, 3rem);
+    --fs-xxl: 1.125rem;
+    --fs-header: 1.875rem;
+    --fs-title: 1.75rem;
     --lh-base: 1.6;
 
     /* Spacing */
@@ -217,7 +217,7 @@ main h1 {
 
 figcaption {
     text-align: center;
-    font-size: 1em;
+    font-size: var(--fs-xs);
     font-style: italic;
     margin-top: var(--space-2xs);
     color: var(--color-caption);
@@ -411,6 +411,10 @@ object[type="application/pdf"] {
 
 @media (min-width: 48em) {
     :root {
+        --fs-lg: 1.2rem;
+        --fs-xxl: 1.3rem;
+        --fs-header: clamp(2rem, 1rem + 4vw, 4rem);
+        --fs-title: clamp(2rem, 1.25rem + 3.5vw, 3rem);
         --icon-size: 3.125rem;
         --skill-height: 4.375rem;
         --skill-gap: var(--space-xl);
@@ -486,6 +490,10 @@ object[type="application/pdf"] {
 
     .audience-award2 {
         max-width: 43.75rem;
+    }
+
+    figcaption {
+        font-size: 1em;
     }
 
     .image-column .generic-image {
