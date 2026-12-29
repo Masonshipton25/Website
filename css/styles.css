@@ -290,13 +290,9 @@ figcaption {
 
 /* ---------- Buttons ---------- */
 button {
-    position: absolute;
-    top: 5.625rem;
-    right: var(--space-2xs);
-    z-index: 50;
-    margin: var(--space-xs);
-    padding: 0.5rem var(--space-sm);
-    font-size: var(--fs-xs);
+    display: block;
+    margin: 0.5rem 0.5rem 0 auto;
+    padding: 0.25rem;
     cursor: pointer;
     border: none;
     border-radius: var(--radius-sm);
@@ -313,8 +309,8 @@ button img {
 #typing-text {
     font-size: var(--fs-xxl);
     color: var(--color-text-muted);
-    white-space: nowrap;
-    overflow: hidden;
+    white-space: normal;
+    overflow-wrap: break-word;
     border-right: 0.125rem solid var(--color-text-muted);
     animation: blink-cursor 0.7s steps(2) infinite;
 }
@@ -379,13 +375,6 @@ a {
     .research-image,
     .audience-award2 {
         width: 90%;
-    }
-
-    button {
-        top: 6.25rem;
-        right: 0.5rem;
-        padding: 0.5625rem 1.125rem;
-        font-size: var(--fs-sm);
     }
 
     ul,
@@ -479,14 +468,6 @@ a {
 
     .image-column .audience-award2 {
         max-width: 43.75rem;
-    }
-
-    button {
-        top: auto;
-        right: var(--space-xs);
-        margin: var(--space-md);
-        padding: var(--space-xs) var(--space-md);
-        font-size: var(--fs-base);
     }
 
     ul,
