@@ -1,3 +1,5 @@
+import { assetPath } from "../utils/assetPath.js";
+
 function HomePage() {
     return (
         <section className="content">
@@ -7,8 +9,8 @@ function HomePage() {
 
             <div className="home-text-and-image">
                 <div className="image-column">
-                    <img src="images/home/mason_shipton.jpg" alt="Me - Mason Shipton" className="generic-image"/>
-                    <img src="images/home/capybara.jpg" alt="Capybara dressed in clothing" className="generic-image"/>
+                    <img src={assetPath("images/home/mason_shipton.jpg")} alt="Me - Mason Shipton" className="generic-image"/>
+                    <img src={assetPath("images/home/capybara.jpg")} alt="Capybara dressed in clothing" className="generic-image"/>
                 </div>
                 <div className="text-column">
                     <p id="p-dark-mode-change">Hi! I'm Mason Shipton — a passionate student, educator, and researcher specializing in natural language processing (NLP) and computer science education.<br></br>
