@@ -12,8 +12,8 @@ function HomePage() {
 
             <div className="home-text-and-image">
                 <div className="image-column">
-                    <img src={assetPath("images/home/mason_shipton.jpg")} alt="Me - Mason Shipton" className="generic-image"/>
-                    <img src={assetPath("images/home/capybara.jpg")} alt="Capybara dressed in clothing" className="generic-image"/>
+                    <img src={assetPath("images/home/mason_shipton.jpg")} alt="Mason Shipton wearing an Ontario Tech University sweater" className="generic-image"/>
+                    <img src={assetPath("images/home/capybara.jpg")} alt="Capybara wearing sunglasses, a straw hat, and a blue Hawaiian shirt" className="generic-image"/>
                 </div>
                 <div className="text-column">
                     <p>Hi! I'm Mason Shipton — a passionate student, educator, and researcher specializing in natural language processing (NLP) and computer science education.</p>
