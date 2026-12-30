@@ -5,7 +5,7 @@ function Header() {
 
     return (
         <header>
-            <h1 id="h1-dark-mode-change">Mason Shipton</h1>
+            <p className="site-name">Mason Shipton</p>
             <p>
                 {text || "\u00A0"}
             </p>

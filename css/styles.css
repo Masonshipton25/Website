@@ -95,21 +95,18 @@ header {
     margin-bottom: var(--space-2xs);
 }
 
-header h1 {
+.site-name {
     font-size: var(--fs-header);
+    font-weight: bold;
     margin: 0;
-    color: var(--color-heading);
+    color: var(--color-title);
+    transition: color var(--transition);
 }
 
 header p {
     font-size: var(--fs-base);
     color: var(--color-text-muted);
     margin: 0 0 var(--space-xs);
-    transition: color var(--transition);
-}
-
-#h1-dark-mode-change {
-    color: var(--color-title);
     transition: color var(--transition);
 }
 
@@ -143,7 +140,8 @@ nav ul li a:hover {
 }
 
 /* ---------- Main Content ---------- */
-main h1 {
+main h1,
+main h2 {
     font-size: var(--fs-title);
     text-align: center;
     color: var(--color-accent);
@@ -486,7 +484,7 @@ object[type="application/pdf"] {
     }
 
     .research-image {
-        max-width: none;
+        max-width: 100%;
     }
 
     .audience-award2 {
