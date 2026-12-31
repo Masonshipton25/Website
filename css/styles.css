@@ -507,7 +507,6 @@ object[type="application/pdf"] {
     main p,
     ul,
     ol {
-        text-align: justify;
         padding-right: var(--space-sm);
     }
 
@@ -534,7 +533,7 @@ object[type="application/pdf"] {
 
     .text-column {
         width: auto;
-        text-align: justify;
+        text-align: left;
     }
 
     .generic-image,
