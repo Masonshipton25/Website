@@ -1,13 +1,17 @@
 import { useEffect, useRef, useState } from "react";
+import { useMotion } from "../context/MotionContext.jsx";
 
 export function useAutoScroll(speed, frameMs) {
   const scrollRef = useRef(null);
   const positionRef = useRef(0);
   const [tooltip, setTooltip] = useState(null);
-  const isPaused = tooltip !== null;
+  const { paused } = useMotion();
+  const isPaused = paused || tooltip !== null;
 
   useEffect(() => {
     if (isPaused) return;
+    
+    if (scrollRef.current) positionRef.current = scrollRef.current.scrollLeft;
 
     const id = setInterval(() => {
       const el = scrollRef.current;
