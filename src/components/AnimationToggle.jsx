@@ -7,7 +7,7 @@ function AnimationToggle() {
   const icon = assetPath(`images/animation_toggle/${paused ? "play" : "pause"}.jpg`);
 
   return (
-    <button type="button" className="motion-toggle" onClick={togglePaused} title={label}>
+    <button type="button" className="header-toggle" onClick={togglePaused} title={label}>
       <img src={icon} alt={label} />
     </button>
   );
