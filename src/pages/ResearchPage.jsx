@@ -13,7 +13,7 @@ function ResearchPage() {
             <h2>Lee Language Lab</h2>
 
             <div className="text-and-image">
-                <p>Since April 2024, I have been working at Lee Language Lab (L³), a research lab at Ontario Tech University and the University of Toronto, led by Dr. Annie En-Shiun Lee. The lab focuses on language diversity and multilingualism in language technology, aiming to make the technology more inclusive and accessible. Notable publications from the lab include <a href="https://arxiv.org/abs/2406.09334" target="_blank" rel="noopener">ProxyLM</a>, a framework for predicting the performance of models such as M2M100 and NLLB in multilingual settings; <a href="https://aclanthology.org/2024.findings-emnlp.793/" target="_blank" rel="noopener">AfriInstruct</a>, which explores instruction-tuning for multiple African languages across various tasks; and <a href="https://arxiv.org/abs/2409.18472" target="_blank" rel="noopener">URIEL+</a>, a knowledge base of language features for natural language processing tasks and linguistics, which I led the development of. Learn more about Lee Language Lab: <a href="https://www.cs.toronto.edu/~ealee/public/" target="_blank" rel="noopener">Lee Language Lab website</a>.</p>
+                <p>Since April 2024, I have been working at Lee Language Lab (L³), a research lab at Ontario Tech University and the University of Toronto, led by Dr. Annie En-Shiun Lee. The lab focuses on language diversity and multilingualism in language technology, aiming to make the technology more inclusive and accessible. Notable publications from the lab include <a href="https://arxiv.org/abs/2406.09334" target="_blank" rel="noopener">ProxyLM</a>, a framework for predicting the performance of models such as M2M100 and NLLB in multilingual settings; <a href="https://aclanthology.org/2024.findings-emnlp.793/" target="_blank" rel="noopener">AfriInstruct</a>, which explores instruction-tuning for multiple African languages across various tasks; and <a href="https://arxiv.org/abs/2409.18472" target="_blank" rel="noopener">URIEL+</a>, a knowledge base of language features for natural language processing tasks and linguistics, which I led the development of. Learn more about Lee Language Lab: <a href="https://www.cs.toronto.edu/~ealee/" target="_blank" rel="noopener">Lee Language Lab website</a>.</p>
                 
                 <figure>
                     <img src={assetPath("images/research/leelab.jpg")} alt="" className="generic-image"/>
@@ -33,7 +33,7 @@ function ResearchPage() {
             </figure>
 
             <div>
-                <p>I am the team lead of the Language Distance team at L³. My work began with assisting in and proofreading the camera-ready version of the workshop paper, <i><a href="https://aclanthology.org/2024.naacl-srw.25/" target="_blank" rel="noopener">A Reproducibility Study on Quantifying Language Similarity: The Impact of Missing Values in the URIEL Knowledge Base</a></i>, for NAACL 2024. This paper aimed to reproduce the language distances in URIEL, a knowledge base that represents languages as geographical, phylogenetic, and typological vectors. In addition, URIEL contains pre-computed numerical distances between these language vectors, indicating how similar (0 for identical) or different (1 for furthest apart) two languages are. These distances are retrieved using lang2vec, a Python query tool for the URIEL knowledge base.</p>
+                <p>I am the team lead of the Language Distance team at Lee Lab. My work began with assisting in and proofreading the camera-ready version of the workshop paper, <i><a href="https://aclanthology.org/2024.naacl-srw.25/" target="_blank" rel="noopener">A Reproducibility Study on Quantifying Language Similarity: The Impact of Missing Values in the URIEL Knowledge Base</a></i>, for NAACL 2024. This paper aimed to reproduce the language distances in URIEL, a knowledge base that represents languages as geographical, phylogenetic, and typological vectors. In addition, URIEL contains pre-computed numerical distances between these language vectors, indicating how similar (0 for identical) or different (1 for furthest apart) two languages are. These distances are retrieved using lang2vec, a Python query tool for the URIEL knowledge base.</p>
 
                 <figure>
                     <img src={assetPath("images/research/uriel.jpg")} alt="Hierarchy of URIEL's typological, genetic, and geographical features, showing how linguistic data is sourced from WALS, SSWL, Ethnologue, and PHOIBLE." className="research-image"/>
@@ -43,7 +43,7 @@ function ResearchPage() {
 
             <p>The authors of the reproducibility study became interested in URIEL after publishing another paper, <i><a href="https://aclanthology.org/2024.findings-eacl.100/" target="_blank" rel="noopener">Predicting Machine Translation Performance on Low-Resource Languages: The Role of Domain Similarity</a></i>. For that study, they used URIEL and lang2vec to retrieve language distances between South Asian languages as predictors for machine translation performance. However, they found that the distances between these languages were nearly identical, which reduced the effectiveness of the distance values as predictors. Upon further investigation, the team discovered that low-resource languages, including many South Asian languages, had sparse data in URIEL, prompting a deeper dive into the knowledge base.</p>
             <p>In their reproducibility study, they found that nearly a third (31.24%) of the languages in URIEL that supported language distances had no typological linguistic feature information. In addition, they discovered that missing values in feature vectors were likely replaced with defaults: a value of 1 if all values were missing, and a 0 if only some values were missing. However, there was no explanation for these replacement decisions in the URIEL paper, URIEL documentation, or the lang2vec library documentation. Furthermore, the study revealed conflicting documentation regarding how the distances were computed, with the URIEL documentation referencing modified angular distance, while the lang2vec documentation referred to cosine distance.</p>
-            <p>This brings us to L³’s next initiative: improving the URIEL knowledge base by addressing the issues identified in the reproducibility study, which I led. To tackle the low typological feature coverage, particularly for low-resource languages, data from five new or updated linguistic resources—SAPhon, BDPROTO, Grambank, APiCS, and eWAVE—was integrated into URIEL+. URIEL+ now includes 361 additional languages compared to URIEL and expands typological feature coverage for 2,898 languages.</p>
+            <p>This brings us to Lee Lab’s next initiative: improving the URIEL knowledge base by addressing the issues identified in the reproducibility study, which I have led. To tackle the low typological feature coverage, particularly for low-resource languages, data from five new or updated linguistic resources (SAPhon, BDPROTO, Grambank, APiCS, and eWAVE) was integrated into URIEL+. URIEL+ now includes 361 additional languages compared to URIEL and expands typological feature coverage for 2,898 languages.</p>
 
             <figure>
                 <img src={assetPath("images/research/feature_coverage.jpg")} alt="Bar charts showing expanded linguistic feature coverage in URIEL+, particularly for low-resource languages, alongside newly introduced morphological data." className="research-image"/>
@@ -76,7 +76,15 @@ function ResearchPage() {
             </ol>
 
             <p>We released URIEL+ as an open-source knowledge base on GitHub and as a Python library. In addition, we presented our work in a paper, <i><a href="https://arxiv.org/abs/2409.18472" target="_blank" rel="noopener">URIEL+: Enhancing Linguistic Inclusion and Usability in a Typological and Multilingual Knowledge Base</a></i>, accepted at the International Conference on Computational Linguistics (COLING 2025).</p>
-        
+
+            <p>We then extended URIEL+ to further reduce missing data, especially for low-resource languages. We added script vectors to represent writing systems, integrated Glottolog to cover more languages and dialects, and expanded lineage-based imputation. This work was published as <i><a href="https://aclanthology.org/2026.lrec-1.863/" target="_blank" rel="noopener">Simple Additions, Substantial Gains: Expanding Scripts, Languages, and Lineage Coverage in URIEL+</a></i> at LREC 2026.</p>
+
+            <p>
+                <a href="https://github.com/Masonshipton25/URIELPlus" target="_blank" rel="noopener">GitHub</a>
+                {" | "}
+                <a href="https://pypi.org/project/urielplus/" target="_blank" rel="noopener">PyPI</a>
+            </p>
+
             <h2>CSCI 4055U - Natural Language Processing</h2>
 
             <figure>
@@ -106,12 +114,6 @@ function ResearchPage() {
             <img src={assetPath("images/research/audience_award.jpg")} alt="Audience Award certificate for the paper Empowering the Future with Multilinguality and Language Diversity" className="audience-award2"/>
                 <figcaption>Association for Computational Linguistics (ACL) 2024 conference Audience Award.</figcaption>
             </figure>
-            
-            <h2>URIEL++</h2>
-
-            <p>I am currently leading enhancements to URIEL+, including the integration of writing systems as a new feature type. These features capture details such as whether a language uses an alphabet, is written left-to-right, or includes spaces between words.</p>
-            <p>We are developing a user-friendly interface for URIEL+ that allows researchers to access the data most relevant to their needs without requiring them to clone a repository or download a library. In addition, we are exploring the feature set of URIEL+ to optimize it by trimming redundant features, reducing the runtime of imputation algorithms.</p>
-            <p>These enhancements have already increased typological feature coverage by up to 150% compared to URIEL. Stay tuned for updates on this exciting initiative!</p>
         </section>
     );
 }
