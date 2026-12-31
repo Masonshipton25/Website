@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { TEXT_ARRAY, TYPING_SPEED, ERASING_SPEED, DELAY_BETWEEN_TEXTS } from "../constants/typingEffectConstants.js";
 
 export function useTypingEffect(texts = TEXT_ARRAY, 
-    { typingSpeed = TYPING_SPEED, erasingSpeed = ERASING_SPEED, delayBetweenTexts = DELAY_BETWEEN_TEXTS} = {}) {
+    { typingSpeed = TYPING_SPEED, erasingSpeed = ERASING_SPEED, delayBetweenTexts = DELAY_BETWEEN_TEXTS, paused = false } = {}) {
         const [displayText, setDisplayText] = useState("");
         const [textIndex, setTextIndex] = useState(0);
         const [isErasing, setIsErasing] = useState(false);
@@ -11,7 +11,7 @@ export function useTypingEffect(texts = TEXT_ARRAY,
         const currentText = texts[textIndex % textCount] ?? "";
 
         useEffect(() => {
-            if (textCount === 0) return;
+            if (paused || textCount === 0) return;
 
             let delay = isErasing ? erasingSpeed : typingSpeed;
             let step = () =>
@@ -40,6 +40,7 @@ export function useTypingEffect(texts = TEXT_ARRAY,
             typingSpeed,
             erasingSpeed,
             delayBetweenTexts,
+            paused
         ]);
 
         return displayText;

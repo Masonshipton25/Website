@@ -1,7 +1,6 @@
 import { Route, Routes } from "react-router-dom";
 
 import SkillsScroll from "./components/SkillsScroll.jsx";
-import DarkModeToggle from "./components/DarkModeToggle.jsx";
 import Header from "./components/Header.jsx";
 import NavBar from "./components/NavBar.jsx";
 import HomePage from "./pages/HomePage.jsx";
@@ -15,7 +14,6 @@ function App() {
    return (
     <>
       <SkillsScroll />
-      <DarkModeToggle />
       <Header />
       <NavBar />
       <main>

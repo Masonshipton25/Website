@@ -4,7 +4,7 @@ function DarkModeToggle() {
     const { toggleDarkMode, toggleIcon } = useDarkModeToggle();
 
     return (
-        <button onClick={toggleDarkMode}>
+        <button type="button" className="header-toggle" onClick={toggleDarkMode}>
             <img src={toggleIcon} alt="Toggle dark mode" />
         </button>
     );
