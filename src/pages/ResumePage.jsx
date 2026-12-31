@@ -10,7 +10,7 @@ function ResumePage() {
         <section className="content">
             <h1>My Resume</h1>
 
-            <p>Below is my OLD resume. Since starting at Ontario Teachers' Pension Plan in May, I have not updated my resume. Therefore, the work I have done at Teachers' as well as papers I continued to publish for Lee Language Lab, are not mentioned. While I tailor my resume for each application, this version serves as a general resume for computer science positions.</p>
+            <p>Below is my resume. While I tailor my resume for each application, this version serves as a general resume for computer science positions.</p>
         
             <p>
                 <a href={assetPath("images/resume/resume.pdf")} target="_blank" rel="noopener">

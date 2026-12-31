@@ -17,7 +17,11 @@ function ContactPage() {
                 </li>
                 <li><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/mason-shipton/" target="_blank" rel="noopener">LinkedIn Profile</a>
                     <img src={assetPath("images/contact/linkedin.jpg")} alt="" className="logo"/>
-                    <p>Follow me for career updates, including new publications, projects, and professional milestones.</p>
+                    <p>Follow me for career updates, including new publications, research, and professional milestones.</p>
+                </li>
+                <li><strong>YouTube</strong>: <a href="https://www.youtube.com/@masonshipton25" target="_blank" rel="noopener">YouTube Channel</a>
+                    <img src={assetPath("images/contact/youtube.jpg")} alt="" className="logo"/>
+                    <p>Watch my recorded conference presentations and academic work.</p>
                 </li>
                 <li><strong>GitHub</strong>: <a href="https://github.com/Masonshipton25" target="_blank" rel="noopener">GitHub Profile</a>
                     <img src={assetPath("images/contact/github.jpg")} alt="" className="logo"/>
