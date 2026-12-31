@@ -16,7 +16,8 @@ function HomePage() {
                     <img src={assetPath("images/home/capybara.jpg")} alt="Capybara wearing sunglasses, a straw hat, and a blue Hawaiian shirt" className="generic-image"/>
                 </div>
                 <div className="text-column">
-                    <p>Hi! I'm Mason Shipton — a passionate student, educator, and researcher specializing in natural language processing (NLP) and computer science education.</p>
+                    <p>Hi! I'm Mason Shipton</p>
+                    <p>I'm a passionate student, educator, and researcher specializing in natural language processing (NLP) and computer science education.</p>
                     <p>Welcome to my personal website! Here, I share my academic journey, research projects, skills, and experiences. Whether you're looking to learn more about my work, explore my latest research, or connect on topics of mutual interest, I'm thrilled to have you here.</p>
                     <p>Feel free to dive into my work, read about ongoing projects, and check out my social media for the latest updates. If you have any questions or would like to connect, don't hesitate to reach out through the contact page.</p>
                     <p>Thank you for visiting, and I hope you enjoy exploring my site!</p>
